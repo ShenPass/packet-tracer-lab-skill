@@ -1,0 +1,4 @@
+interface:
+  display_name: "Packet Tracer 网络实训"
+  short_description: "在 Windows 或 Parallels 虚拟机中搭建、验证并交付 Packet Tracer 实训项目"
+  default_prompt: "用 $packet-tracer-lab 接手我的 Packet Tracer 实训，先检查已有工程和任务书，再搭建、实测并整理报告。"
