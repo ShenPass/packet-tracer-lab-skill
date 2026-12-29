@@ -1,0 +1,6 @@
+{
+  "Core.txt": ["hostname Core", "ip routing", "interface Vlan10", "ip access-group 110 in", "end"],
+  "C1-S2.txt": ["hostname C1-S2", "switchport trunk allowed vlan 10,80", "switchport access vlan 10", "end"],
+  "Border.txt": ["hostname Border", "ip nat inside source list 1 interface GigabitEthernet0/1 overload", "end"],
+  "Lab1.txt": ["hostname Lab1", "ip address 192[.]168[.]60[.]10 255[.]255[.]255[.]0", "transport input ssh", "end"]
+}
